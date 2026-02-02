@@ -1,1 +1,16 @@
 # lab-prg-4-exercise-implementing-tuples
+nums = (10,20,30,40,50,20)
+print("Original tuple: ",nums)
+print("First:",nums[0])
+print("Last:",nums[-1])
+print("Slice:",nums[1:5])
+print("Count of 20:",nums.count(20))
+print("index of 40:",nums.index(40))
+print("Length:",len(nums))
+print("max:",max(nums))
+print("Min:",min(nums))
+print("sum:",sum(nums))
+new_tuple = nums + (60, 70)
+print("Concatenated:", new_tuple)
+repeat_tuple = nums * 2
+print("Repeated:", repeat_tuple)
